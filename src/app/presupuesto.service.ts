@@ -87,7 +87,7 @@ export class PresupuestoService {
   // URL de la API del backend. Detecta automáticamente si está en producción o desarrollo local.
   // IMPORTANTE: Reemplaza la URL de abajo con la dirección real que te asigne Render al desplegar el backend.
   private readonly apiUrl = typeof window !== 'undefined' && window.location.hostname !== 'localhost' && window.location.hostname !== '127.0.0.1'
-    ? 'https://moto-repuestos-backend.onrender.com/api/presupuestos'
+    ? 'https://moto-respuesto-premiun.onrender.com/api/presupuestos'
     : 'http://localhost:8080/api/presupuestos';
 
   constructor(private readonly http: HttpClient) {}
